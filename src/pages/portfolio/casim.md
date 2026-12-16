@@ -4,7 +4,7 @@ portfolioOrder: 1
 card:
   title: "CASim: Internal AI Assistant"
   summary: "The only designer, researcher, and front-end developer on an internal AI assistant, built on a custom MCP server, that makes years of inconsistent construction data answerable. Currently in UAT and beta testing."
-  image: "/assets/img/casim-dashboard.webp"
+  image: "/assets/img/casim-agent-center.webp"
   badges: ["AI", "MCP", "Enterprise"]
   group: "Professional"
   featured: true
@@ -94,7 +94,7 @@ camps:
 <p class="cs-kicker">Step 4 &middot; Final design</p>
 <h2>One server, three clients: Claude Desktop for daily use, MCP Inspector for testing, and a custom interface for everyone else.</h2>
 <p>With design, research, and the front end all in my hands, a bad answer could be traced to the tool, the prompt, or the data without waiting on a handoff.</p>
-<figure class="cs-figure"><img src="/assets/img/casim-dashboard.webp" alt="CASim agents dashboard" width="1200" height="782" loading="lazy" /><figcaption>Agents grouped by domain, with search and usage totals.</figcaption></figure>
+<figure class="cs-figure"><img src="/assets/img/casim-agent-center.webp" alt="CASim agents dashboard" width="1200" height="782" loading="lazy" /><figcaption>Agents grouped by domain, with search and usage totals.</figcaption></figure>
 <figure class="cs-figure"><img src="/assets/img/casim-architecture.svg" alt="Three clients connect to one MCP server, which gates access to four project data sources" width="760" height="420" loading="lazy" /><figcaption>One server behind three clients, so a tool can be checked in isolation before judging how it feels in the interface.</figcaption></figure>
 </section>
 <section id="impact" class="cs-step">
